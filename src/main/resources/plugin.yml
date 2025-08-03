@@ -1,0 +1,4 @@
+name: AddFood
+version: '1.0.0'
+main: com.wayvi.addfood.AddFood
+api-version: '1.21'
